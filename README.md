@@ -28,9 +28,9 @@ docker run -d --name charts-artistas --restart unless-stopped --env-file .env -e
 
 Se abre en <http://localhost:8793>.
 
-## Instalación desde REPEAT-ONE
+## Instalación desde tumtumpa
 
-Este módulo forma parte de [REPEAT-ONE](https://volteret4.github.io/repeat-one-web/), que permite elegir qué módulos instalar: [ver la instalación](https://github.com/volteret4/repeat-one-web#instalación). Allí se llama `charts_artistas`.
+Este módulo forma parte de [tumtumpa](https://volteret4.github.io/tumtumpa-web/), que permite elegir qué módulos instalar: [ver la instalación](https://github.com/volteret4/tumtumpa-web#instalación). Allí se llama `charts_artistas`.
 
 ## Versión pública
 
