@@ -2,6 +2,8 @@
 
 Visor al estilo de `charts_sellos`, pero por artista: escribes un nombre y muestra su discografía, con vídeos de YouTube y la información de Last.fm.
 
+**[Instalación](#instalación-individual)** · **[Uso](#uso)** · [Documentación](https://volteret4.github.io/docs/proyectos/charts_artistas/)
+
 ## Para qué sirve
 
 Para explorar la discografía de un artista de un vistazo: un mosaico de portadas con vídeos de YouTube e información de Last.fm, guardado en tu servidor para no repetir consultas.
@@ -31,6 +33,10 @@ Se abre en <http://localhost:8793>.
 ## Instalación desde tumtumpa
 
 Este módulo forma parte de [tumtumpa](https://volteret4.github.io/tumtumpa-web/), que permite elegir qué módulos instalar: [ver la instalación](https://github.com/volteret4/tumtumpa-web#instalación). Allí se llama `charts_artistas`.
+
+## Uso
+
+Escribe el nombre de un artista, elige la coincidencia correcta y qué secciones traer. La discografía se va completando en segundo plano. Pulsa un disco para ver sus vídeos y su información; **▶ Álbumes**, **▶ EPs** y **▶ Singles** abren una playlist de YouTube con lo que estás viendo.
 
 ## Versión pública
 
